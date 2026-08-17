@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhi thích chan ko?</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+            margin: 0;
+        }
+
+        /* Khung chứa bàn tay */
+        .hand {
+            position: relative;
+            width: 200px;
+            height: 200px;
+        }
+
+        /* Định dạng chung cho các ngón tay */
+        .finger {
+            position: absolute;
+            bottom: 60px;
+            width: 30px;
+            background-color: #ffdbac; /* Màu da */
+            border: 3px solid #333;
+            border-bottom: none;
+            border-radius: 15px 15px 0 0;
+        }
+
+        /* Cấu trúc chi tiết từng ngón */
+        .index-finger {
+            left: 40px;
+            height: 40px; /* Ngón trỏ cụp thấp */
+        }
+
+        .middle-finger {
+            left: 75px;
+            height: 110px; /* Ngón giữa giơ cao hẳn lên */
+            z-index: 2;
+        }
+
+        .ring-finger {
+            left: 110px;
+            height: 40px; /* Ngón áp út cụp thấp */
+        }
+
+        .pinky {
+            left: 145px;
+            height: 35px; /* Ngón út cụp thấp */
+        }
+
+        /* Lòng bàn tay (Nắm đấm) */
+        .palm {
+            position: absolute;
+            bottom: 0;
+            left: 35px;
+            width: 145px;
+            height: 65px;
+            background-color: #ffdbac;
+            border: 3px solid #333;
+            border-radius: 0 0 20px 20px;
+        }
+
+        /* Ngón cái gập ngang */
+        .thumb {
+            position: absolute;
+            bottom: 20px;
+            left: 5px;
+            width: 45px;
+            height: 25px;
+            background-color: #ffdbac;
+            border: 3px solid #333;
+            border-radius: 15px 0 0 15px;
+            transform: rotate(-10deg);
+            z-index: 3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hand">
+        <div class="finger index-finger"></div>
+        <div class="finger middle-finger"></div>
+        <div class="finger ring-finger"></div>
+        <div class="finger pinky"></div>
+        <div class="palm"></div>
+        <div class="thumb"></div>
+    </div>
+
+</body>
+</html>
